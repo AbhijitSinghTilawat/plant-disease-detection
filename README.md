@@ -16,3 +16,21 @@ A full-stack AI-powered web application that detects plant diseases from leaf im
 ## ▶️ How to Run
 
 ### Backend
+
+venv\Scripts\activate
+uvicorn app:app --reload
+
+
+### Frontend
+
+cd frontend
+npm install
+npm start
+
+
+## 📸 Output
+Upload an image → Get prediction + confidence + remedies
+
+---
+
+Built by Abhijit Singh Tilawat
