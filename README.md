@@ -15,13 +15,15 @@ A full-stack AI-powered web application that detects plant diseases from leaf im
 
 ## ▶️ How to Run
 
-### Backend
+## Backend
+
 
 venv\Scripts\activate
 uvicorn app:app --reload
 
 
-### Frontend
+## Frontend
+
 
 cd frontend
 npm install
